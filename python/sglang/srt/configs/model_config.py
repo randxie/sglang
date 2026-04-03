@@ -154,6 +154,7 @@ class ModelConfig:
         # Set enable_multimodal
         if enable_multimodal is None:
             mm_disabled_models = [
+                "Gemma4ForConditionalGeneration",
                 "Gemma3ForConditionalGeneration",
                 "Llama4ForConditionalGeneration",
                 "Step3VLForConditionalGeneration",
